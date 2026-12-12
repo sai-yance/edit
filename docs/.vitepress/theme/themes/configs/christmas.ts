@@ -23,36 +23,36 @@ export const christmasTheme: Theme = {
   modes: {
     light: {
       brand: {
-        1: '#AE2531',
-        2: '#8C1B25',
-        3: '#195E36',
-        soft: '#FBE9EB'
+        1: '#C41E2B',
+        2: '#9E1520',
+        3: '#166534',
+        soft: '#FCEAEA'
       },
-      bg: '#FAF9F7',
-      bgAlt: '#F2F0EC',
-      bgElv: 'rgba(250, 249, 247, 0.9)',
+      bg: '#FAF9F8',
+      bgAlt: '#F2F1F0',
+      bgElv: 'rgba(250, 249, 248, 0.9)',
       text: {
-        1: '#1D2220',
-        2: '#4A544F',
-        3: '#646F6A'
+        1: '#1E1B1B',
+        2: '#4E4747',
+        3: '#736B6B'
       },
       button: {
         brand: {
-          bg: '#195E36',
-          border: '#134A2A',
+          bg: '#C41E2B',
+          border: '#A31621',
           text: '#FFFFFF',
-          hoverBorder: '#0F3D22',
+          hoverBorder: '#8A121C',
           hoverText: '#FFFFFF',
-          hoverBg: '#134A2A',
-          activeBorder: '#0C301B',
+          hoverBg: '#A81824',
+          activeBorder: '#730F17',
           activeText: '#FFFFFF',
-          activeBg: '#0F3D22'
+          activeBg: '#8A121C'
         },
         alt: {
-          bg: '#EBE9E5',
-          text: '#222825',
-          hoverBg: '#DFDCD6',
-          hoverText: '#161A18'
+          bg: '#EAE8E6',
+          text: '#242020',
+          hoverBg: '#DFDCDA',
+          hoverText: '#141212'
         }
       },
       customBlock: {
@@ -63,104 +63,104 @@ export const christmasTheme: Theme = {
           textDeep: '#153A50'
         },
         tip: {
-          bg: '#E8F4EC',
-          border: '#246B43',
-          text: '#184F30',
-          textDeep: '#113A23'
+          bg: '#E6F5EC',
+          border: '#1F6E43',
+          text: '#14532D',
+          textDeep: '#0E3B20'
         },
         warning: {
           bg: '#FBF3DC',
-          border: '#B07D1E',
-          text: '#7A5410',
-          textDeep: '#5C3D0A'
+          border: '#B5811F',
+          text: '#7D5610',
+          textDeep: '#5E3E0A'
         },
         danger: {
           bg: '#FCE9EB',
-          border: '#B52B37',
-          text: '#871C26',
-          textDeep: '#6B141C'
+          border: '#C41E2B',
+          text: '#8C1620',
+          textDeep: '#6B1018'
         }
       },
       selection: {
-        bg: '#F6D5D8'
+        bg: '#D1F2DE'
       },
       home: {
         heroNameColor: 'transparent',
-        heroNameBackground: 'linear-gradient(120deg, #B52330 25%, #B87A1E)',
+        heroNameBackground: 'linear-gradient(120deg, #D62828 25%, #8A1424)',
         heroImageBackground:
-          'linear-gradient(-45deg, #E87A82 50%, #78C896 50%)',
-        heroImageFilter: 'blur(56px)'
+          'linear-gradient(-45deg, #F05252 50%, #34C769 50%)',
+        heroImageFilter: 'blur(52px)'
       }
     },
     dark: {
       brand: {
-        1: '#4CC77E',
-        2: '#70DA9A',
-        3: '#27854E',
-        soft: '#183023'
+        1: '#F25C54',
+        2: '#FF7E78',
+        3: '#C92A2A',
+        soft: '#361719'
       },
-      bg: '#151817',
-      bgAlt: '#111413',
-      bgElv: '#1C211F',
+      bg: '#171415',
+      bgAlt: '#121011',
+      bgElv: '#1F1B1C',
       text: {
-        1: '#EFF2F0',
-        2: '#BCC5C0',
-        3: '#88948E'
+        1: '#F5F2F0',
+        2: '#C8C2C0',
+        3: '#948E8C'
       },
       button: {
         brand: {
-          bg: '#1B683C',
-          border: '#24824C',
-          text: '#F7FAF8',
-          hoverBorder: '#2E995C',
+          bg: '#C92A2A',
+          border: '#E03E3E',
+          text: '#FFFFFF',
+          hoverBorder: '#F25C54',
           hoverText: '#FFFFFF',
-          hoverBg: '#217C48',
-          activeBorder: '#1B683C',
-          activeText: '#F7FAF8',
-          activeBg: '#15522F'
+          hoverBg: '#DF3636',
+          activeBorder: '#B52222',
+          activeText: '#FFFFFF',
+          activeBg: '#A61E1E'
         },
         alt: {
-          bg: '#232826',
-          text: '#E4EAE6',
-          hoverBg: '#2D3431',
-          hoverText: '#F5F7F6'
+          bg: '#2A2627',
+          text: '#EDEAE8',
+          hoverBg: '#363133',
+          hoverText: '#FFFFFF'
         }
       },
       customBlock: {
         info: {
-          bg: '#12242E',
-          border: '#3B8BB8',
-          text: '#C6E4F5',
-          textDeep: '#93CCF0'
+          bg: '#13222E',
+          border: '#3B82B6',
+          text: '#CBE6FA',
+          textDeep: '#93CCF5'
         },
         tip: {
-          bg: '#11291D',
-          border: '#2E8F57',
-          text: '#C2F0D5',
-          textDeep: '#8CE2B1'
+          bg: '#0E281B',
+          border: '#217346',
+          text: '#C6F2D8',
+          textDeep: '#8AE4B0'
         },
         warning: {
-          bg: '#2B220E',
-          border: '#BA8B2C',
-          text: '#F7E3B0',
-          textDeep: '#F2CF7E'
+          bg: '#2E220B',
+          border: '#C48F23',
+          text: '#FCE6B0',
+          textDeep: '#F5CE73'
         },
         danger: {
-          bg: '#2E1317',
-          border: '#C43B47',
-          text: '#FAD0D4',
-          textDeep: '#F5A6AE'
+          bg: '#331215',
+          border: '#C9363E',
+          text: '#FAD2D4',
+          textDeep: '#F59FA4'
         }
       },
       selection: {
-        bg: '#5C1E26'
+        bg: '#1C5435'
       },
       home: {
         heroNameColor: 'transparent',
-        heroNameBackground: 'linear-gradient(120deg, #EC626E 20%, #F0C674)',
+        heroNameBackground: 'linear-gradient(120deg, #F25454 32%, #F8F6F2)',
         heroImageBackground:
-          'linear-gradient(-45deg, #C82838 50%, #228B4E 50%)',
-        heroImageFilter: 'blur(56px)'
+          'linear-gradient(-45deg, #D92B36 50%, #1E9E54 50%)',
+        heroImageFilter: 'blur(52px)'
       }
     }
   }
