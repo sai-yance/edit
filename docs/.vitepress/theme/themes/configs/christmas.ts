@@ -23,36 +23,36 @@ export const christmasTheme: Theme = {
   modes: {
     light: {
       brand: {
-        1: '#14663E',
-        2: '#C21E32',
-        3: '#C21E32',
-        soft: '#E2F3EA'
+        1: '#BD1E32',
+        2: '#8C5B04',
+        3: '#A16A08',
+        soft: '#FBE8EA'
       },
-      bg: '#F3F7F4',
-      bgAlt: '#E6EFE9',
+      bg: '#F2F7F4',
+      bgAlt: '#E6EFEA',
       bgElv: '#FBFDFC',
       text: {
-        1: '#14211A',
-        2: '#3E5247',
-        3: '#5C7366'
+        1: '#132119',
+        2: '#3D5246',
+        3: '#5A7365'
       },
       button: {
         brand: {
-          bg: '#C21E32',
-          border: '#9E1627',
+          bg: '#14663E',
+          border: '#0E4D2E',
           text: '#FFFFFF',
-          hoverBorder: '#82111F',
+          hoverBorder: '#0A3B23',
           hoverText: '#FFFFFF',
-          hoverBg: '#A61729',
-          activeBorder: '#6B0D19',
+          hoverBg: '#105433',
+          activeBorder: '#082E1B',
           activeText: '#FFFFFF',
-          activeBg: '#8A1221'
+          activeBg: '#0C4228'
         },
         alt: {
           bg: '#DFEAE3',
-          text: '#16261E',
+          text: '#14241B',
           hoverBg: '#D0E0D6',
-          hoverText: '#0E1A14'
+          hoverText: '#0D1812'
         }
       },
       customBlock: {
@@ -76,28 +76,28 @@ export const christmasTheme: Theme = {
         },
         danger: {
           bg: '#FCE8EA',
-          border: '#C21E32',
+          border: '#BD1E32',
           text: '#8A1324',
           textDeep: '#690D1A'
         }
       },
       selection: {
-        bg: '#F7E3A8'
+        bg: '#F8E3A3'
       },
       home: {
         heroNameColor: 'transparent',
-        heroNameBackground: 'linear-gradient(120deg, #C41E33 26%, #C98A14 90%)',
+        heroNameBackground: 'linear-gradient(120deg, #C41E33 26%, #B87B10 90%)',
         heroImageBackground:
-          'radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.7), transparent 55%), linear-gradient(135deg, #F05A66 48%, #F5C44E 52%)',
+          'radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.72), transparent 55%), linear-gradient(135deg, #F05A66 48%, #F2BE46 52%)',
         heroImageFilter: 'blur(54px)'
       }
     },
     dark: {
       brand: {
-        1: '#F26D76',
-        2: '#F5CC6A',
-        3: '#197A4B',
-        soft: '#33191E'
+        1: '#F0C45A',
+        2: '#F46872',
+        3: '#C42536',
+        soft: '#292211'
       },
       bg: '#0E1A15',
       bgAlt: '#09120E',
@@ -147,17 +147,17 @@ export const christmasTheme: Theme = {
         },
         danger: {
           bg: '#331218',
-          border: '#CC2B3E',
+          border: '#C42536',
           text: '#FAD0D6',
           textDeep: '#F599A6'
         }
       },
       selection: {
-        bg: '#1C5E3E'
+        bg: '#6E1B2B'
       },
       home: {
         heroNameColor: 'transparent',
-        heroNameBackground: 'linear-gradient(120deg, #F04E5E 26%, #F5D07A 86%)',
+        heroNameBackground: 'linear-gradient(120deg, #F04E5E 26%, #F5CE72 86%)',
         heroImageBackground:
           'radial-gradient(circle at 30% 25%, rgba(255, 250, 240, 0.42), transparent 55%), linear-gradient(135deg, #D92B3E 48%, #F0B43C 52%)',
         heroImageFilter: 'blur(54px)'
