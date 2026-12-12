@@ -16,6 +16,7 @@
 
 import type { ThemeRegistry } from '../types'
 import { catppuccinTheme } from './catppuccin'
+import { christmasTheme } from './christmas'
 import { colorThemes } from './colors'
 import { halloweenTheme } from './halloween'
 import { monochromeTheme } from './monochrome'
@@ -23,6 +24,7 @@ import { monolithTheme } from './monolith'
 
 export const themeRegistry: ThemeRegistry = {
   catppuccin: catppuccinTheme,
+  christmas: christmasTheme,
   halloween: halloweenTheme,
   monochrome: monochromeTheme,
   monolith: monolithTheme,
@@ -31,6 +33,7 @@ export const themeRegistry: ThemeRegistry = {
 
 export {
   catppuccinTheme,
+  christmasTheme,
   halloweenTheme,
   monochromeTheme,
   monolithTheme,
