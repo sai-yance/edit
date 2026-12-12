@@ -23,30 +23,30 @@ export const christmasTheme: Theme = {
   modes: {
     light: {
       brand: {
-        1: '#B4232C',
-        2: '#155C2F',
-        3: '#8E1B22',
-        soft: '#FCE8E8'
+        1: '#BD2F2F',
+        2: '#22ff00ff',
+        3: '#155C2F',
+        soft: '#a200ffff'
       },
-      bg: '#FAF9F6',
-      bgAlt: '#F1F0EC',
-      bgElv: 'rgba(255, 255, 255, 0.85)',
+      bg: '#f8fafc',
+      bgAlt: '#eef2f5',
+      bgElv: '#eef2f5',
       text: {
-        1: '#1C1F1D',
-        2: '#424A45',
-        3: '#6B746E'
+        1: '#353638ff',
+        2: '#334155',
+        3: '#6b7280'
       },
       button: {
         brand: {
           bg: '#155C2F',
           border: '#0E3B1F',
-          text: '#ffffff',
-          hoverBorder: '#0E3B1F',
-          hoverText: '#ffffff',
-          hoverBg: '#114A26',
-          activeBorder: '#0A2E17',
-          activeText: '#ffffff',
-          activeBg: '#0E3B1F'
+          text: 'rgba(255, 255, 255)',
+          hoverBorder: '#072a15ff',
+          hoverText: 'rgba(255, 255, 255)',
+          hoverBg: '#072a15ff',
+          activeBorder: '#072a15ff',
+          activeText: 'rgba(255, 255, 255)',
+          activeBg: '#072a15ff'
         },
         alt: {
           bg: '#484848',
@@ -57,10 +57,10 @@ export const christmasTheme: Theme = {
       },
       customBlock: {
         info: {
-          bg: '#E8F3EC',
-          border: '#155C2F',
-          text: '#14532D',
-          textDeep: '#0E3B1F'
+          bg: '#dbeafe',
+          border: '#1e40af',
+          text: '#1e40af',
+          textDeep: '#1e3a8a'
         },
         tip: {
           bg: '#D8F8E4',
@@ -82,43 +82,38 @@ export const christmasTheme: Theme = {
         }
       },
       selection: {
-        bg: '#F8D4D6'
+        bg: '#bfdbfe'
       },
       home: {
         heroNameColor: 'transparent',
         heroNameBackground:
-          '-webkit-linear-gradient(120deg, #B4232C 30%, #155C2F)',
+          '-webkit-linear-gradient(120deg, #BD2F2F 30%, #f9fafb)',
         heroImageBackground:
-          'linear-gradient(-45deg, #B4232C 50%, #155C2F 50%)',
+          'linear-gradient(-45deg, #BD2F2F 50%, #f9fafb 50%)',
         heroImageFilter: 'blur(44px)'
       }
     },
     dark: {
       brand: {
-        1: '#38B75C',
-        2: '#E0525C',
-        3: '#268C43',
-        soft: '#162B1E'
+        1: '#2CA03C',
+        2: '#22ff00ff',
+        3: '#5C151A',
+        soft: '#a200ffff'
       },
-      bg: '#141816',
-      bgAlt: '#101412',
-      bgElv: '#1B211E',
-      text: {
-        1: '#F3F5F4',
-        2: '#C7D0CA',
-        3: '#8E9A93'
-      },
+      bg: 'rgb(26, 26, 26)',
+      bgAlt: 'rgb(23, 23, 23)',
+      bgElv: '#242424',
       button: {
         brand: {
           bg: '#155C2F',
-          border: '#1E7A40',
-          text: '#ffffff',
-          hoverBorder: '#2CA03C',
-          hoverText: '#ffffff',
-          hoverBg: '#1B703A',
-          activeBorder: '#155C2F',
-          activeText: '#ffffff',
-          activeBg: '#0E3B1F'
+          border: '#0E3B1F',
+          text: 'rgba(255, 255, 255)',
+          hoverBorder: '#072a15ff',
+          hoverText: 'rgba(255, 255, 255)',
+          hoverBg: '#072a15ff',
+          activeBorder: '#072a15ff',
+          activeText: 'rgba(255, 255, 255)',
+          activeBg: '#072a15ff'
         },
         alt: {
           bg: '#484848',
@@ -129,40 +124,41 @@ export const christmasTheme: Theme = {
       },
       customBlock: {
         info: {
-          bg: '#11261B',
-          border: '#2CA03C',
-          text: '#B8ECC8',
-          textDeep: '#86EFAC'
+          bg: '#0c4a6e',
+          border: '#0284c7',
+          text: '#bae6fd',
+          textDeep: '#bae6fd'
         },
         tip: {
           bg: '#0C2A20',
           border: '#184633',
           text: '#B0EBC9',
-          textDeep: '#86EFAC'
+          textDeep: '#166534'
         },
         warning: {
-          bg: '#3B2D08',
-          border: '#9A7818',
+          bg: '#403207',
+          border: '#7E6211',
           text: '#F9DE88',
-          textDeep: '#FDE68A'
+          textDeep: '#92400e'
         },
         danger: {
-          bg: '#3B0D12',
-          border: '#9B222C',
-          text: '#F8C4C8',
-          textDeep: '#FCA5A5'
+          bg: '#3F060A',
+          border: '#7C0F18',
+          text: '#F7C1BC',
+          textDeep: '#991b1b'
         }
       },
       selection: {
-        bg: '#5C1A20'
+        bg: '#1e3a8a'
       },
       home: {
         heroNameColor: 'transparent',
         heroNameBackground:
-          '-webkit-linear-gradient(120deg, #F3F5F4 25%, #E0525C)',
-        heroImageBackground: 'linear-gradient(-45deg, #38B75C 50%, #B4232C 50%)',
+          '-webkit-linear-gradient(120deg, #f9fafb 30%, #BD2F2F)',
+        heroImageBackground: 'linear-gradient(-45deg, #f9fafb 50%,#BD2F2F 50%)',
         heroImageFilter: 'blur(44px)'
       }
     }
   }
 }
+
